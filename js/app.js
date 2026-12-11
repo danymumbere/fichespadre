@@ -52,7 +52,7 @@ function initNavigation() {
 }
 
 function switchPage(pageId) {
-  document.querySelectorAll(".page-view").forEach(p => p.classList.remove("active"));
+  document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
   const target = document.getElementById(`page-${pageId}`);
   if (target) target.classList.add("active");
 
